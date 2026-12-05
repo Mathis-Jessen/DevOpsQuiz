@@ -1,0 +1,13 @@
+# Changelog
+
+Toutes les modifications notables du projet DevOpsQuiz sont listees ici.
+
+## [1.0.0] - 2026-12-XX
+### Ajoute
+- Menu principal : commencer un quiz, regles, meilleurs scores, quitter.
+- 50 questions (10 par categorie : Linux, Git/GitHub, Jenkins, Docker, principes DevOps), 4 choix et une seule bonne reponse.
+- Choix d'une categorie ou d'un quiz general de 10 questions.
+- Score sur 10, pourcentage et message de fin.
+- Sauvegarde du pseudo, du score et de la date dans `data/scores.csv`.
+- Affichage des 5 meilleurs scores.
+- Tests JUnit, script `test.sh`, Jenkinsfile et Dockerfile.

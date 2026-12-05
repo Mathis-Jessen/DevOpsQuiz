@@ -1,0 +1,18 @@
+# Fichiers compiles Java
+*.class
+build/
+out/
+
+# Journaux
+*.log
+
+# Donnees locales du jeu
+data/
+
+# Bibliotheques telechargees
+lib/*.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
