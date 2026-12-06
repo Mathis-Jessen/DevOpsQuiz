@@ -2,6 +2,11 @@
 
 Toutes les modifications notables du projet DevOpsQuiz sont listees ici.
 
+## [1.1.0] - 2026-12-06
+### Ajoute
+- Affichage de la duree de la partie dans l ecran de resultat et dans les logs.
+- Tests JUnit sur le format de la duree.
+
 ## [1.0.0] - 2026-12-06
 ### Ajoute
 - Menu principal : commencer un quiz, regles, meilleurs scores, quitter.

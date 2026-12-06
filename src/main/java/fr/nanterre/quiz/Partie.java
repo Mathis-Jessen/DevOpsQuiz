@@ -8,6 +8,8 @@ public class Partie {
     private final List<Question> questions;
     private int indexCourant = 0;
     private int score = 0;
+    private final long debutMillis = System.currentTimeMillis();
+    private long finMillis = -1;
 
     public Partie(List<Question> questions) {
         if (questions == null || questions.isEmpty()) {
@@ -34,6 +36,9 @@ public class Partie {
             score++;
         }
         indexCourant++;
+        if (estTerminee()) {
+            finMillis = System.currentTimeMillis();
+        }
         return correcte;
     }
 
@@ -63,5 +68,22 @@ public class Partie {
             return "Correct, mais il faut reviser certains points.";
         }
         return "A revoir : relisez le cours et retentez votre chance.";
+    }
+
+    public long getDureeSecondes() {
+        long fin = finMillis >= 0 ? finMillis : System.currentTimeMillis();
+        return Math.max(0, (fin - debutMillis) / 1000);
+    }
+
+    public static String formaterDuree(long secondes) {
+        if (secondes < 0) {
+            throw new IllegalArgumentException("La duree ne peut pas etre negative");
+        }
+        long minutes = secondes / 60;
+        long reste = secondes % 60;
+        if (minutes == 0) {
+            return reste + " s";
+        }
+        return minutes + " min " + reste + " s";
     }
 }
