@@ -1,6 +1,7 @@
 package fr.nanterre.quiz;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
@@ -36,5 +37,27 @@ class PartieTest {
         for (Categorie c : Categorie.values()) {
             assertEquals(10, banque.tirer(c, 10, new Random()).size());
         }
+    }
+
+    @Test
+    void formatDeLaDuree() {
+        assertEquals("45 s", Partie.formaterDuree(45));
+        assertEquals("1 min 42 s", Partie.formaterDuree(102));
+        assertEquals("2 min 0 s", Partie.formaterDuree(120));
+    }
+
+    @Test
+    void dureeNegativeRefusee() {
+        assertThrows(IllegalArgumentException.class, () -> Partie.formaterDuree(-1));
+    }
+
+    @Test
+    void dureeDePartieNonNegative() {
+        List<Question> questions = new BanqueQuestions().tirer(null, 10, new Random(1));
+        Partie partie = new Partie(questions);
+        while (!partie.estTerminee()) {
+            partie.repondre("A");
+        }
+        assertTrue(partie.getDureeSecondes() >= 0);
     }
 }
