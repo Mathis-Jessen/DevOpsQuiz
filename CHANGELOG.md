@@ -2,6 +2,10 @@
 
 Toutes les modifications notables du projet DevOpsQuiz sont listees ici.
 
+## [1.1.1] - 2026-12-06
+### Modifie
+- README mis a jour : prerequis (Debian, Java 21 pour Jenkins, Docker), versions et exploitation.
+
 ## [1.1.0] - 2026-12-06
 ### Ajoute
 - Affichage de la duree de la partie dans l ecran de resultat et dans les logs.
