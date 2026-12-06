@@ -33,7 +33,7 @@ public class Partie {
         Question q = questionCourante();
         boolean correcte = q.estCorrecte(saisie);
         if (correcte) {
-            score++;
+            score += 2;
         }
         indexCourant++;
         if (estTerminee()) {
