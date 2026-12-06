@@ -2,7 +2,7 @@
 
 Toutes les modifications notables du projet DevOpsQuiz sont listees ici.
 
-## [1.0.0] - 2026-12-XX
+## [1.0.0] - 2026-12-06
 ### Ajoute
 - Menu principal : commencer un quiz, regles, meilleurs scores, quitter.
 - 50 questions (10 par categorie : Linux, Git/GitHub, Jenkins, Docker, principes DevOps), 4 choix et une seule bonne reponse.
